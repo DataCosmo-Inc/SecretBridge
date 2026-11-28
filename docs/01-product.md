@@ -1,0 +1,7 @@
+# Product specification
+Problem: cloud AI is useful but users may not want to send sensitive details. SecretBridge separates private interpretation from cloud reasoning, with user-visible disclosure control. It is not a guarantee of anonymity or a certified DLP solution.
+Primary audience: small business professionals; demo uses fictional overdue-invoice email drafting. Second fixture: employee meeting summary. Third: local-only rewrite.
+P0 journey: (1) prepare device model (2) enter synthetic text (3) local AI suggests sensitive spans (4) deterministic rules add candidates (5) review/edit sanitized preview and select local-only or cloud (6) explicitly approve exact payload (7) cloud drafts answer (8) browser restores known placeholders (9) show actual inference source and request receipt. Clear session button.
+Distinctiveness: semantic firewall, user-approved exact disclosure, two AI roles, local reconstruction, fail-closed fallback, observable trust boundary.
+P1 only after P0 passes: disclosure levels (strict vs contextual, with explicit user review), locally generated abstraction e.g. amount band (opt-in), receipt export of metadata only, Japanese UI. No arbitrary file upload, auth, database, mobile port, background agent, RAG or browser extension in MVP.
+Success: 3-minute demo shows genuine local and cloud inference, canary absence from outbound request, offline/local failure behavior, clear limitations. Do not claim zero knowledge or zero leakage.
