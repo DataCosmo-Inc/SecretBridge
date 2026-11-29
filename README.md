@@ -11,8 +11,9 @@ Built on **Firebase AI Logic** (`ONLY_ON_DEVICE` Gemini Nano + `ONLY_IN_CLOUD` G
 ## Live Demo
 
 - **Production Web App (Firebase Hosting):** https://secretbridge.web.app
+- **Devpost Submission (`#BuildHybridAI 2026`):** https://devpost.com/software/secretbridge *(Formally submitted `2026-11-29 JST`)*
 - **Public Source Repository (GitHub):** https://github.com/DataCosmo-Inc/SecretBridge
-- **Demo Video (YouTube, <= 3 min, English):** https://youtu.be/B_LbwK-BmCg *(Version 1.2 uploaded; scheduled for public release on `2026-11-29 00:00 JST` — public playback verification pending)*
+- **Demo Video (YouTube, <= 3 min, English):** https://youtu.be/B_LbwK-BmCg *(Public; unauthenticated playback & English subtitles confirmed)*
 - **YouTube Channel:** https://www.youtube.com/@DataCosmo
 - **Track:** Firebase Hybrid AI Hackathon (`#BuildHybridAI 2026`) — Web / Desktop Chrome
 - **License:** [Apache-2.0](./LICENSE) · **Release Provenance:** Generated from verified Release Candidate `5b8d8bb` (private development history retained separately)

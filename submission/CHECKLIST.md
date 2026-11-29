@@ -40,13 +40,13 @@
 - [x] Clean checkout (`npm ci`, `typecheck`, `lint`, `test`, `test:e2e`, `build` without `.env`) & dedicated keyboard-only accessibility smoke test (`scripts/audit-a11y-keyboard.mjs`) verified (`2026-11-28`)
 - [x] Record redacted Gate G4 evidence in `evidence/phase4-g4.md`
 
-## Phase 4-D: Release Candidate & Final Hackathon Submission (Local RC Complete `2026-11-28`; External Actions Require Owner Approval)
+## Phase 4-D: Public Release & Official Hackathon Submission (COMPLETE — `2026-11-28`–`2026-11-29 JST`)
 - [x] Back up 4 untouched owner evidence originals outside project with SHA-256 verification & add `.gitignore` protection
-- [x] Update `README.md` & `submission/DEVPOST.md` with live public demo URL (`https://secretbridge.web.app`) and Gate G4 real measurements (Demo Video URL & Repo URL marked pending)
+- [x] Update `README.md` & `submission/DEVPOST.md` with live public demo URL (`https://secretbridge.web.app`), public GitHub URL, public YouTube URL, Devpost URL, and Gate G4 real measurements
 - [x] Finalize `submission/VIDEO_SCRIPT.md` (`2:45` <= 3:00 official limit; EN narration, EN SRT subtitles, JP shooting/editing guide)
 - [x] Verify official Devpost rules (`https://firebasehybridaihackathon.devpost.com/` — `2026-11-28`: deadline `Nov 30, 2026 2:00 PM PT` / `2026-12-01 07:00 JST`, video `<= 3:00`, public GitHub/GitLab + OSS license, free judging access `Dec 10–16, 2026`)
-- [x] Final tracked-files & full Git history security audit (`0` secrets, `0` `.env`, `0` `.har`, `0` local `file:///` paths at HEAD)
-- [x] Clean public release repository prepared from RC `5b8d8bb` with GitHub URL (`https://github.com/DataCosmo-Inc/SecretBridge`) and YouTube URL (`https://youtu.be/B_LbwK-BmCg`, scheduled `2026-11-29 00:00 JST`) reflected in `README.md` & `submission/DEVPOST.md`
-- [ ] Confirm YouTube demo video Version 1.2 (`https://youtu.be/B_LbwK-BmCg`) is publicly playable with English subtitles after scheduled release (`2026-11-29 00:00 JST` — NOT YET publicly live)
-- [ ] Owner approves and pushes `main` to `https://github.com/DataCosmo-Inc/SecretBridge`
-- [ ] Owner submits final entry on Devpost before `2026-12-01 07:00 JST` (`Nov 30, 2026 2:00 PM PT`) and maintains free public demo access through `2026-12-16`
+- [x] Final tracked-files & full Git history security audit (`0` secrets, `0` `.env`, `0` `.har`, `0` local `file:///` paths)
+- [x] Clean public release repository published to `https://github.com/DataCosmo-Inc/SecretBridge` (`main`, initial public commit `c28ade8`, verified unauthenticated clone & Apache-2.0 license)
+- [x] YouTube demo video Version 1.2 (`https://youtu.be/B_LbwK-BmCg`) publicly live; unauthenticated playback & English subtitles confirmed by owner (full-length & HD re-check not executed; description external URLs non-clickable, accepted limitation since Devpost provides clickable links)
+- [x] Official Devpost submission completed (`https://devpost.com/software/secretbridge`, `"Project submitted!"` confirmed `2026-11-29 JST`; unauthenticated incognito access verified by owner)
+- [ ] Maintain free public demo availability (`https://secretbridge.web.app`) and conduct Phase 5 judging-period quota/security monitoring through `2026-12-16`

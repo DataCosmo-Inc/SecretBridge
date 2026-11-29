@@ -1,6 +1,6 @@
 # SecretBridge — Devpost Submission Copy (English)
 
-> **Status:** Final submission draft prepared in Phase 4-D after Gate G4 `12/12 PASS` (`2026-11-28`; generated from verified RC `5b8d8bb`). YouTube demo video Version 1.2 is uploaded and scheduled for public release on `2026-11-29 00:00 JST` (public availability verification pending). GitHub public push and Devpost final submission require separate owner approval.
+> **Status:** Formally submitted to `#BuildHybridAI 2026` on `2026-11-29 JST` (generated from verified RC `5b8d8bb`; Gate G4 `12/12 PASS`; public GitHub repository live and unauthenticated YouTube playback with English subtitles confirmed).
 
 ---
 
@@ -11,9 +11,10 @@
 **Powerful AI. Less disclosure.** — A local-first hybrid AI disclosure boundary built on Firebase AI Logic that uses on-device Gemini Nano to make Gemini Cloud safer to use.
 
 ## Links
+- **Devpost Submission:** https://devpost.com/software/secretbridge
 - **Live Demo:** https://secretbridge.web.app
 - **Repository URL (Apache-2.0):** https://github.com/DataCosmo-Inc/SecretBridge
-- **Demo Video (YouTube, <= 3 min, English):** https://youtu.be/B_LbwK-BmCg *(Scheduled for public release `2026-11-29 00:00 JST` — public verification pending)*
+- **Demo Video (YouTube, <= 3 min, English):** https://youtu.be/B_LbwK-BmCg *(Public; unauthenticated playback & English subtitles confirmed)*
 - **YouTube Channel:** https://www.youtube.com/@DataCosmo
 
 ---
